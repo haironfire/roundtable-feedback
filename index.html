@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AEC AI Roundtable: Feedback</title>
+<style>
+  :root { --ink:#1f2328; --muted:#5f6670; --line:#d9dde3; --accent:#1f5f8b; --bg:#f6f7f9; --err:#b42318; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 26px; font-weight: 600; margin: 0 0 6px; }
+  .intro { color: var(--muted); margin: 0 0 28px; }
+  .q { background:#fff; border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:0 0 16px; }
+  .q > p, .q legend { font-weight:600; margin:0 0 10px; padding:0; }
+  fieldset { border:0; margin:0; padding:0; min-width:0; }
+  .hint { color:var(--muted); font-weight:400; font-size:14px; }
+  .group { font-weight:600; font-size:14px; color:var(--accent); margin:14px 0 2px; }
+  label.opt:has(input:disabled) { color:var(--muted); cursor:default; }
+  label.opt { display:flex; gap:10px; align-items:flex-start; padding:6px 0; cursor:pointer; }
+  label.opt input { margin-top:5px; }
+  textarea, input[type=text] { width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  textarea { min-height:90px; resize:vertical; }
+  .small { margin-top:10px; }
+  button { font:inherit; font-weight:600; color:#fff; background:var(--accent); border:0; border-radius:8px; padding:12px 22px; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:default; }
+  #status { margin:14px 0 0; }
+  #status.err { color:var(--err); }
+  #fallback { display:none; width:100%; min-height:200px; margin-top:10px; font:13px/1.4 ui-monospace, Menlo, Consolas, monospace; }
+  .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  footer { color:var(--muted); font-size:13px; margin-top:28px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AEC AI Roundtable: feedback</h1>
+  <p class="intro">Thanks for being part of our first meeting. This takes about three minutes, and your answers will shape the February session. Only Carl sees responses.</p>
+
+  <form id="f" novalidate>
+    <div class="hp" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+    <div class="q">
+      <p><label for="name">Your name <span class="hint">(optional)</span></label></p>
+      <input type="text" id="name" name="name" autocomplete="name">
+    </div>
+
+    <div class="q">
+      <p><label for="takeaway">1. What was the single most useful thing you took away?</label></p>
+      <textarea id="takeaway" name="takeaway"></textarea>
+    </div>
+
+    <fieldset class="q">
+      <legend>2. Did you leave feeling more confident that others are working through the same AI challenges?</legend>
+      <label class="opt"><input type="radio" name="confidence" value="Yes"> Yes</label>
+      <label class="opt"><input type="radio" name="confidence" value="Somewhat"> Somewhat</label>
+      <label class="opt"><input type="radio" name="confidence" value="No"> No</label>
+    </fieldset>
+
+    <fieldset class="q">
+      <legend>3. How did the balance feel between open discussion and a structured agenda?</legend>
+      <label class="opt"><input type="radio" name="balance" value="More structure"> I'd like more structure</label>
+      <label class="opt"><input type="radio" name="balance" value="About right"> About right</label>
+      <label class="opt"><input type="radio" name="balance" value="More open discussion"> I'd like more open discussion</label>
+    </fieldset>
+
+    <fieldset class="q">
+      <legend>4. Was the venue and setup conducive to discussion?</legend>
+      <label class="opt"><input type="radio" name="venue" value="Yes"> Yes</label>
+      <label class="opt"><input type="radio" name="venue" value="Mostly"> Mostly</label>
+      <label class="opt"><input type="radio" name="venue" value="Not really"> Not really</label>
+      <input type="text" class="small" name="venue_comment" placeholder="Anything we should change? (optional)" aria-label="Venue comment">
+    </fieldset>
+
+    <fieldset class="q" id="topicsSet">
+      <legend>5. Which topics would you most like to cover next? <span class="hint">Choose up to three.</span></legend>
+      <p class="group">Technical</p>
+      <label class="opt"><input type="checkbox" name="topics" value="Selecting and comparing AI tools"> Selecting and comparing AI tools</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Prompting tips and practical examples"> Prompting tips and practical examples</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Data security, privacy, and confidential project information"> Data security, privacy, and confidential project information</label>
+      <label class="opt"><input type="checkbox" name="topics" value="AI in design and GIS software (e.g., Civil 3D, Revit, GIS tools)"> AI in design and GIS software (e.g., Civil 3D, Revit, GIS tools)</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Custom assistants, agents, and automations"> Custom assistants, agents, and automations</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Managing internal knowledge for AI use"> Managing internal knowledge for AI use</label>
+      <p class="group">People</p>
+      <label class="opt"><input type="checkbox" name="topics" value="Staff training and sharing practical examples"> Staff training and sharing practical examples</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Getting leadership buy-in"> Getting leadership buy-in</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Building an internal AI champions group"> Building an internal AI champions group</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Addressing staff concerns about AI, jobs, and changing roles"> Addressing staff concerns about AI, jobs, and changing roles</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Building AI skills into hiring and career paths"> Building AI skills into hiring and career paths</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Sharing AI lessons across firms"> Sharing AI lessons across firms</label>
+      <p class="group">Process</p>
+      <label class="opt"><input type="checkbox" name="topics" value="AI policy and governance"> AI policy and governance</label>
+      <label class="opt"><input type="checkbox" name="topics" value="AI-assisted proposals and qualifications packages"> AI-assisted proposals and qualifications packages</label>
+      <label class="opt"><input type="checkbox" name="topics" value="QA/QC of AI-assisted work"> QA/QC of AI-assisted work</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Client expectations, disclosure, and contract language about AI"> Client expectations, disclosure, and contract language about AI</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Measuring time savings, quality, and ROI"> Measuring time savings, quality, and ROI</label>
+      <label class="opt"><input type="checkbox" name="topics" value="Choosing and piloting AI use cases"> Choosing and piloting AI use cases</label>
+      <label class="opt"><input type="checkbox" name="topics" value="AI for everyday project delivery (e.g., meeting notes, reports, specifications, project coordination, and construction administration)"> AI for everyday project delivery (e.g., meeting notes, reports, specifications, project coordination, and construction administration)</label>
+      <p class="hint" id="topicCount">0 of 3 selected</p>
+      <input type="text" class="small" name="topics_other" placeholder="Something else? (optional)" aria-label="Other topic">
+    </fieldset>
+
+    <div class="q">
+      <p><label for="stuck">6. Is there a specific problem you're stuck on that you'd like the group's input on?</label></p>
+      <textarea id="stuck" name="stuck"></textarea>
+    </div>
+
+    <fieldset class="q">
+      <legend>7. Would you find value in a way to stay connected between meetings? <span class="hint">Check all that apply.</span></legend>
+      <label class="opt"><input type="checkbox" name="connect" value="Shared email list"> Shared email list</label>
+      <label class="opt"><input type="checkbox" name="connect" value="Teams channel"> Teams channel</label>
+      <label class="opt"><input type="checkbox" name="connect" value="Slack channel"> Slack channel</label>
+      <label class="opt"><input type="checkbox" name="connect" value="Shared resource folder"> Shared resource folder</label>
+      <label class="opt"><input type="checkbox" name="connect" value="No, meetings are enough"> No, the meetings are enough</label>
+    </fieldset>
+
+    <div class="q">
+      <p><label for="other">8. Anything else you'd like to share?</label></p>
+      <textarea id="other" name="other"></textarea>
+    </div>
+
+    <button type="submit" id="send">Send to Carl</button>
+    <p id="status" role="status" aria-live="polite"></p>
+    <textarea id="fallback" readonly aria-label="Your answers to copy"></textarea>
+  </form>
+
+  <footer>AEC AI Roundtable, facilitated by Carl Springer, Zingerworks</footer>
+</main>
+
+<script>
+  const ENDPOINT = "https://script.google.com/macros/s/AKfycbzVt4tFIlfTpVPOFLKWL6WmlBp8Fmx5033MZrzuSTGln7vihqm2hzhOWEoz4nz4l2tt/exec";
+  const form = document.getElementById("f");
+  const status = document.getElementById("status");
+  const fallback = document.getElementById("fallback");
+  const btn = document.getElementById("send");
+  const loadedAt = Date.now();
+
+  function collect() {
+    const fd = new FormData(form);
+    return {
+      name: fd.get("name") || "",
+      takeaway: fd.get("takeaway") || "",
+      confidence: fd.get("confidence") || "",
+      balance: fd.get("balance") || "",
+      venue: fd.get("venue") || "",
+      venue_comment: fd.get("venue_comment") || "",
+      topics: fd.getAll("topics").join("; "),
+      topics_other: fd.get("topics_other") || "",
+      stuck: fd.get("stuck") || "",
+      connect: fd.getAll("connect").join("; "),
+      other: fd.get("other") || "",
+      website: fd.get("website") || ""
+    };
+  }
+
+  function isEmpty(d) {
+    return Object.keys(d).every(k => k === "name" || k === "website" || !String(d[k]).trim());
+  }
+
+  const topicBoxes = [...document.querySelectorAll('input[name="topics"]')];
+  const topicCount = document.getElementById("topicCount");
+  const MAX_TOPICS = 3;
+  function updateTopics() {
+    const n = topicBoxes.filter(b => b.checked).length;
+    topicBoxes.forEach(b => { if (!b.checked) b.disabled = n >= MAX_TOPICS; });
+    topicCount.textContent = n + " of " + MAX_TOPICS + " selected" + (n >= MAX_TOPICS ? ". Uncheck one to choose a different topic." : "");
+  }
+  topicBoxes.forEach(b => b.addEventListener("change", updateTopics));
+
+  form.addEventListener("input", () => { if (status.classList.contains("err")) { status.textContent = ""; status.className = ""; } });
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const data = collect();
+    if (topicBoxes.filter(b => b.checked).length > MAX_TOPICS) {
+      status.textContent = "Choose up to three topics in question 5.";
+      status.className = "err";
+      return;
+    }
+    if (isEmpty(data)) {
+      status.textContent = "Answer at least one question before sending.";
+      status.className = "err";
+      return;
+    }
+    if (data.website || Date.now() - loadedAt < 3000) {
+      status.textContent = "Sent. Thank you!";
+      return;
+    }
+    btn.disabled = true;
+    status.className = "";
+    status.textContent = "Sending...";
+    try {
+      const res = await fetch(ENDPOINT, { method: "POST", body: JSON.stringify(data) });
+      const out = await res.json();
+      if (!out.ok) throw new Error(out.error || "Not saved");
+      form.querySelectorAll("input, textarea, button").forEach(el => { if (el.id !== "fallback") el.disabled = true; });
+      status.textContent = "Sent. Thank you! See you in February.";
+    } catch (err) {
+      btn.disabled = false;
+      status.className = "err";
+      status.textContent = "Your answers didn't go through. Please copy the text below and email it to carl.springer@zingerworks.com.";
+      const lines = Object.entries(data).filter(([k]) => k !== "website").map(([k, v]) => k + ": " + v);
+      fallback.value = lines.join("\n");
+      fallback.style.display = "block";
+    }
+  });
+</script>
+</body>
+</html>
